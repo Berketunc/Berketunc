@@ -1,5 +1,5 @@
 # About Me:
-Hi! Im Berke and Im a first year student at The University of Manchester studying Computer Science & Maths.<br><br>My primary interests include:<br><br>- Machine Learning & AI Engineering<br>- Quantitative & Chaotic Systems<br>- Quantum Computing & Algorithms<br><br>I enjoy building models, analyzing complex systems, and designing algorithms that operate under uncertainty.<br>
+Hi! Im Berke and Im a first year student at The University of Manchester studying Computer Science & Maths.<br><br>My primary interests include:<br><br>- Machine Learning & AI Research/Engineering<br>- Time Series<br>- Quantum Computing & Algorithms<br><br>I enjoy building models, analyzing complex systems, and tackling with uncertainty.<br>
 
 
 ## 🌐 Socials:
