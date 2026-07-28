@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./moto-nixos.svg" alt="Berke Tunç — neofetch-style banner" width="100%" />
-</p>
-
 <h1 align="center">Berke Tunç</h1>
 <p align="center">AI Researcher / Research Engineer · Embodied AI</p>
 
