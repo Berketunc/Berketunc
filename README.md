@@ -30,12 +30,10 @@ Computer Science & Mathematics undergraduate at the University of Manchester, wo
 
 | Project | Description |
 |---|---|
-| [SchedFlow](https://github.com/Berketunc/SchedFlow) | How different scheduling/orchestration strategies affect transformer inference performance |
-| [ML-Stock-Project](https://github.com/Berketunc/ML-Stock-Project) | Functional ML pipeline at the intersection of maths, finance, and data science |
-| [GravitySim](https://github.com/Berketunc/GravitySim) | N-body gravity simulator |
 | [ParticleSim](https://github.com/Berketunc/ParticleSim) | Particle physics simulation |
 | [AivationSim](https://github.com/Berketunc/AivationSim) | Aviation/flight simulation |
 | [Weathify](https://github.com/Berketunc/Weathify) | Weather data application |
+| [ML-Stock-Project](https://github.com/Berketunc/ML-Stock-Project) | Functional ML pipeline at the intersection of maths, finance, and data science |
 
 ### Tech Stack
 
