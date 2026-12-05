@@ -1,5 +1,4 @@
 <h1 align="center">Berke Tunç</h1>
-<p align="center">AI Researcher / Research Engineer · Embodied AI</p>
 
 <p align="center">
 I prefer principled models over voodoo constants.<br/>
